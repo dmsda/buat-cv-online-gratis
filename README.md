@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Buat CV Gratis
 
-## Getting Started
+Aplikasi web pembuat CV modern, ATS-friendly, dan 100% gratis. Dibangun menggunakan Next.js, React, dan Tailwind CSS.
 
-First, run the development server:
+## Fitur Utama
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **ATS-Friendly**: Format CV yang telah dioptimalkan agar mudah dibaca oleh sistem ATS (Applicant Tracking System).
+- **Ekspor Dokumen**: Unduh CV Anda dengan mudah dalam format PDF atau Word (DOCX).
+- **Live Preview**: Lihat perubahan profil, pengalaman, dan skill di CV Anda secara langsung (real-time).
+- **Audit Otomatis**: Dilengkapi dengan sistem peringatan otomatis (ATS Warnings & Keyword Audit) untuk memastikan kualitas CV standar profesional.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Teknologi yang Digunakan
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [Next.js 15+](https://nextjs.org/) (App Router)
+- [React 19](https://reactjs.org/)
+- [Tailwind CSS v4](https://tailwindcss.com/)
+- [Puppeteer](https://pptr.dev/) (untuk pembuatan file PDF)
+- [Docx](https://docx.js.org/) (untuk pembuatan file Word/DOCX)
+- [File Saver](https://github.com/eligrey/FileSaver.js)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Memulai Pengembangan (Development)
 
-## Learn More
+Untuk menjalankan proyek ini di lingkungan lokal (development server):
 
-To learn more about Next.js, take a look at the following resources:
+1. Pastikan Anda sudah menginstal dependensi:
+   ```bash
+   npm install
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2. Jalankan server lokal:
+   ```bash
+   npm run dev
+   ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3. Buka [http://localhost:3000](http://localhost:3000) di browser Anda untuk melihat hasilnya.
 
-## Deploy on Vercel
+## Cara Menggunakan
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Isi form yang berisi data diri, ringkasan profil, pengalaman kerja, pendidikan, serta keterampilan (skills).
+2. Perhatikan panduan dan indikator ATS yang muncul untuk memastikan penggunaan kata kunci (keywords) yang tepat.
+3. Setelah selesai, klik tombol ekspor (Download PDF atau Download Word) untuk menyimpan CV Anda.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Kontribusi
+
+Beri tahu jika ada masukan atau masalah yang ditemukan. Silakan buka _Issue_ atau lakukan _Pull Request_.
